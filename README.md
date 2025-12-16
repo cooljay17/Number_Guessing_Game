@@ -1,0 +1,1 @@
+This project is to learn python baseic functions
